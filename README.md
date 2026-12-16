@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kao273183/mk-qa-master/main/assets/logo.png" alt="Jack Kao" width="120" />
-</p>
+<picture>
+  <source media="(max-width: 620px)" srcset="assets/qa-station/hero-mobile.svg">
+  <img src="assets/qa-station/hero.svg" width="100%" alt="MINIKAO QA STATION: Jack Kao’s pink-and-lime mascot in pixel squares">
+</picture>
 
 <h1 align="center">Jack Kao</h1>
 
@@ -17,6 +18,15 @@
 ---
 
 ### About me
+
+```text
+$ git log --oneline --max-count=3
+● qa       Write tests and make failures easier to investigate
+│
+● mcp      Build the tools I wish those tests had
+│
+● apps     Ship 吃吃帖 and 別扣我 on iOS + Android
+```
 
 QA engineer by trade. I spend my days writing tests, and my evenings shipping the tools I wish those tests had.
 
@@ -44,6 +54,8 @@ The family wraps the *rails*; code-writing stays in your IDE. Three MCPs, one pi
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/kao273183/mk-plan-master">
+        <img src="assets/qa-station/project-02.svg" width="260" alt="mk-plan-master project card" />
+        <br/>
         <strong>mk-plan-master</strong>
       </a>
       <br/>
@@ -57,6 +69,8 @@ The family wraps the *rails*; code-writing stays in your IDE. Three MCPs, one pi
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/kao273183/mk-spec-master">
+        <img src="assets/qa-station/project-03.svg" width="260" alt="mk-spec-master project card" />
+        <br/>
         <strong>mk-spec-master</strong>
       </a>
       <br/>
@@ -70,10 +84,14 @@ The family wraps the *rails*; code-writing stays in your IDE. Three MCPs, one pi
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/kao273183/mk-qa-master">
+        <img src="assets/qa-station/project-01.svg" width="260" alt="mk-qa-master project card" />
+        <br/>
         <strong>mk-qa-master</strong>
       </a>
       <br/>
       <sub>測試大師</sub>
+      <br/>
+      <img src="https://raw.githubusercontent.com/kao273183/mk-qa-master/main/assets/logo.png" alt="MK QA Master logo" width="36" />
       <br/>
       <sub>cross-runner test gen · run · coach</sub>
       <br/><br/>
@@ -172,6 +190,10 @@ Two indie apps I built, maintain, and dogfood every day. Both iOS + Android.
 
 ### Stats
 
+[![GitHub contribution grid, 666 contributions in the public snapshot ending December 16, 2026](assets/qa-station/contributions.svg)](https://github.com/kao273183#contribution-graph)
+
+<sub>Snapshot from GitHub’s public contribution calendar. Open the graph for live activity.</sub>
+
 <p>
   <img src="https://img.shields.io/github/followers/kao273183?label=Followers&style=for-the-badge&color=D4A843&labelColor=0D1117" alt="Followers" />
   <img src="https://komarev.com/ghpvc/?username=kao273183&style=for-the-badge&color=D4A843&label=Profile+views" alt="Profile views" />
@@ -200,5 +222,5 @@ these URLs at <your-deployment>.vercel.app instead.
 - GitHub — you're already here
 
 <p align="center">
-  <sub>Building solo · MIT license · feedback always welcome</sub>
+  <sub>Building solo · see each repo for its license · feedback always welcome</sub>
 </p>
