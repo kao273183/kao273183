@@ -6,8 +6,8 @@
 <h1 align="center">Jack Kao</h1>
 
 <p align="center">
-  <strong lang="zh-Hant">軟體測試工程師，專注跨平台驗證、測試自動化與人工審核的 AI 工作流程。我也開發 <code>mk-*</code> MCP 工具和獨立 App。</strong><br />
-  <em>QA engineer focused on cross-platform testing, automation, and human-reviewed AI workflows. I build the <code>mk-*</code> MCP family and ship indie apps.</em>
+  <strong lang="zh-Hant">我擅長串接系統與整合資料，讓需求、測試證據、產品數據和團隊通知接得起來。我用這套做法做 QA，也開發 <code>mk-*</code> MCP 工具和獨立 App。</strong><br />
+  <em>I connect systems and bring their data together so requirements, test evidence, product analytics, and team updates stay in sync. I apply this to QA, build the <code>mk-*</code> MCP toolkit, and ship indie apps.</em>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ### About me
 
-![Jack Kao：軟體測試與自動化、mk-* MCP 工具、吃吃帖與別扣我。 QA engineer, MCP tool builder, and indie app developer.](assets/qa-station/about-card.svg)
+![Jack Kao：系統串接與資料整合、mk-* MCP 工具、吃吃帖與別扣我。 Systems integration, MCP tools, and indie apps.](assets/qa-station/about-card.svg)
 
 <details>
 <summary>展開完整自介 · Read the full introduction</summary>
@@ -55,7 +55,10 @@ Hobby is the same as work — build software, chase new tech, try to make QA sim
 
 I build QA workflows that connect requirements, test cases, automation, and release evidence. My day-to-day work spans **iOS, Android (including Flutter), Web, APIs, and back-office CMS**, with coverage across membership, payments, points, and campaigns.
 
-![QA 自動化流程：先從規格定義驗收，由 AI 草擬案例並人工審核，再執行 API、Web 和實機測試，最後發布報告並驗證 GA4。 QA automation flow: define acceptance, draft and review cases, run automated tests, and verify the evidence.](assets/qa-station/automation-flow.svg)
+**串接實例／Integration example：** 用 Jira、API 規格和測試管理平台對齊需求，用 Sentry 和 GA4 補齊錯誤與行為證據，再用報告與 Slack 讓結果和後續事項回到團隊手上。<br />
+I link requirements in Jira and API specs to test cases, use Sentry and GA4 for error and event evidence, and bring results and follow-ups back to the team through reports and Slack.
+
+![系統串接流程：整合規格與案例，AI 彙整後由人工審核，串接測試與數據，再發布報告與同步團隊。 Systems integration: link specs to cases, review AI-assisted work, connect evidence and analytics, then share reports and updates.](assets/qa-station/automation-flow.svg)
 
 **01 / 測試設計與品質管理 · Test design & quality management**  
 我統一團隊的黑箱／白箱測試案例撰寫規範、分類標準，以及 Jira 的測試回報和缺陷追蹤格式。每個預期結果都對應規格章節，讓 RD、PM 和 QA 用同一套標準驗收。
