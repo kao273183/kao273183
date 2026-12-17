@@ -55,6 +55,8 @@ Hobby is the same as work — build software, chase new tech, try to make QA sim
 
 I build QA workflows that connect requirements, test cases, automation, and release evidence. My day-to-day work spans **iOS, Android (including Flutter), Web, APIs, and back-office CMS**, with coverage across membership, payments, points, and campaigns.
 
+![QA 自動化流程：先從規格定義驗收，由 AI 草擬案例並人工審核，再執行 API、Web 和實機測試，最後發布報告並驗證 GA4。 QA automation flow: define acceptance, draft and review cases, run automated tests, and verify the evidence.](assets/qa-station/automation-flow.svg)
+
 **01 / 測試設計與品質管理 · Test design & quality management**  
 我統一團隊的黑箱／白箱測試案例撰寫規範、分類標準，以及 Jira 的測試回報和缺陷追蹤格式。每個預期結果都對應規格章節，讓 RD、PM 和 QA 用同一套標準驗收。
 
