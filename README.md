@@ -85,6 +85,10 @@ Regression runs generate HTML reports that I publish through AWS S3 and CloudFro
 
 I connect Claude Code and MCP with Jira, Sentry, GA4, and a test management platform. AI drafts cases from requirements and API specs; people review them before they enter the platform. I built MCP tools to seed synthetic data and control dedicated test devices, packaged **20+ QA Agent Skills** for repeatable work, and built a Slack agent to summarize QA queues and deployment status, flag spec changes, and track follow-ups.
 
+#### 米糕實例：這次部署還有哪些單沒測？ · MiniKao in action
+
+![模擬案例：自建整合層對照 Jira、部署與測試紀錄，米糕 Agent 整理待測清單並標明來源。 Example only: custom integration matches data, then MiniKao summarizes pending tests and shows sources.](assets/qa-station/minikao-agent-example.svg)
+
 ---
 
 ### What I'm building
