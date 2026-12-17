@@ -6,7 +6,7 @@
 <h1 align="center">Jack Kao</h1>
 
 <p align="center">
-  <em>QA engineer building the <code>mk-*</code> MCP family for the full AI dev pipeline.</em>
+  <em>QA engineer focused on cross-platform testing, automation, and human-reviewed AI workflows. I build the <code>mk-*</code> MCP family and ship indie apps.</em>
 </p>
 
 <p align="center">
@@ -36,6 +36,27 @@ Two parallel tracks:
 - **Apps** — `吃吃帖` (location-based foodie community) and `別扣我` (driver's dashboard / speed-cam companion), both on iOS + Android.
 
 Hobby is the same as work — build software, chase new tech, try to make QA simpler. Less *"AI replaces testers"* hype, more *"the next round of tests is one prompt away."*
+
+---
+
+### How I work in QA · 工作專業
+
+I build QA workflows that connect requirements, test cases, automation, and release evidence. My day-to-day work spans **iOS, Android (including Flutter), Web, APIs, and back-office CMS**, with coverage across membership, payments, points, and campaigns.
+
+**01 / Test design & quality management**  
+I standardize how the team writes and classifies black-box and white-box cases and reports results and defects in Jira. Each expected result points back to the relevant spec section so engineering, product, and QA can review against the same acceptance criteria.
+
+**02 / API automation**  
+I build Pytest suites for positive, negative, boundary, and error scenarios, including response-schema checks. I maintain scripts in the test management platform, review changes through PRs, and map tests to API docs to track coverage. I also built a workflow that diffs API spec revisions and alerts the responsible engineers.
+
+**03 / Web & mobile E2E**  
+I use Playwright for back-office Web E2E and Maestro on physical Android devices for app E2E. The mobile suites cover authenticated flows in a controlled test environment.
+
+**04 / Test reporting & analytics QA**  
+Regression runs generate HTML reports that I publish through AWS S3 and CloudFront. For analytics, I cross-check SDK logs, GTM configuration, and GA4 reports, including events from in-app WebViews. I added safeguards so test traffic stays in the test environment.
+
+**05 / AI-assisted QA**  
+I connect Claude Code and MCP with Jira, Sentry, GA4, and a test management platform. AI drafts cases from requirements and API specs; people review them before they enter the platform. I built MCP tools to seed synthetic data and control dedicated test devices, packaged **20+ QA Agent Skills** for repeatable work, and built a Slack agent to summarize QA queues and deployment status, flag spec changes, and track follow-ups.
 
 ---
 
