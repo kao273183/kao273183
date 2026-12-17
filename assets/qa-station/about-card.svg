@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="369" viewBox="0 0 560 369" role="img" aria-labelledby="cardTitle cardDescription">
 <title id="cardTitle">關於 Jack Kao · About Jack Kao</title>
-<desc id="cardDescription">軟體測試工程師、mk-* MCP 工具開發者，也是吃吃帖與別扣我的獨立開發者。QA engineer, creator of the mk-* MCP toolkit, and indie developer of 吃吃帖 and 別扣我.</desc>
+<desc id="cardDescription">擅長系統串接和資料整合的軟體測試工程師、mk-* MCP 工具開發者，也是吃吃帖與別扣我的獨立開發者。QA engineer focused on systems and data integration, creator of the mk-* MCP toolkit, and indie developer of 吃吃帖 and 別扣我.</desc>
 <defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="3" height="3" rx=".5" fill="#302135"/></pattern><linearGradient id="edge"><stop stop-color="#e175ac"/><stop offset=".58" stop-color="#483748"/><stop offset="1" stop-color="#a6be64"/></linearGradient></defs>
 <rect x="1" y="1" width="558" height="367" rx="16" fill="#151119" stroke="url(#edge)"/>
 <path fill="url(#grid)" d="M412 14h128v80H412z"/>
@@ -14,9 +14,9 @@
 <rect x="20" y="0" width="520" height="72" rx="8" fill="#211827" stroke="#453249"/>
 <rect x="33" y="14" width="44" height="44" rx="6" fill="#150f19" stroke="#fb83b4" stroke-opacity=".65"/>
 <text x="55" y="42" fill="#fb83b4" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="700">01</text>
-<text x="93" y="27" fill="#f6eff7" font-family="PingFang TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif" font-size="21" font-weight="700">軟體測試與自動化</text>
-<text x="93" y="51" fill="#d8ccdf" font-family="DejaVu Sans Mono,monospace" font-size="14">Software testing &amp; automation</text>
-<text x="525" y="23" fill="#fb83b4" text-anchor="end" font-family="PingFang TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif" font-size="12">iOS · Android · Web · API</text>
+<text x="93" y="27" fill="#f6eff7" font-family="PingFang TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif" font-size="21" font-weight="700">系統串接與資料整合</text>
+<text x="93" y="51" fill="#d8ccdf" font-family="DejaVu Sans Mono,monospace" font-size="14">Systems &amp; data integration</text>
+<text x="525" y="23" fill="#fb83b4" text-anchor="end" font-family="PingFang TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif" font-size="12">Jira · Sentry · GA4 · Slack</text>
 </g>
 <g transform="translate(0 188)">
 <rect x="20" y="0" width="520" height="72" rx="8" fill="#211827" stroke="#453249"/>
