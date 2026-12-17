@@ -20,6 +20,11 @@
 
 ### About me
 
+![Jack Kao：軟體測試與自動化、mk-* MCP 工具、吃吃帖與別扣我。 QA engineer, MCP tool builder, and indie app developer.](assets/qa-station/about-card.svg)
+
+<details>
+<summary>展開完整自介 · Read the full introduction</summary>
+
 ```text
 $ git log --oneline --max-count=3
 ● qa       Write tests and make failures easier to investigate
@@ -39,6 +44,8 @@ Two parallel tracks:
 - **Apps** — `吃吃帖` (location-based foodie community) and `別扣我` (driver's dashboard / speed-cam companion), both on iOS + Android.
 
 Hobby is the same as work — build software, chase new tech, try to make QA simpler. Less *"AI replaces testers"* hype, more *"the next round of tests is one prompt away."*
+
+</details>
 
 ---
 
